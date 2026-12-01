@@ -33,6 +33,7 @@ export const sideyConfig = {
   navigation: [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
+    { label: "Halfway to Hessler", href: "/halfway"},
     { label: "Hessler Street Fair", href: "/26street-fair" },
     { label: "History", href: "/history" },
     { label: "Donate", href: "/donate" },
