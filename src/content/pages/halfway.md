@@ -2,6 +2,7 @@
 title: "(Not Quite) Halfway to Hessler"
 description: ""
 ---
+import {Image} from 'astro:assets';
 import poster from '../img/colorartforsocials.png';
 <Image alt="Not Quite Halfway to Hessler Poster" src={poster}/>
 
