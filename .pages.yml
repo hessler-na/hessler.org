@@ -1,0 +1,25 @@
+content:
+  - name: pages
+    label: Pages
+    type: collection
+    path: src/content/pages
+    filename: "{primary}.mdx"
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: string
+      - name: body
+        type: rich-text
+  - name: streetfair-faq
+    label: Street Fair FAQ
+    type: file
+    path: src/content/streetfair-faq.json
+    fields:
+      - name: id
+        type: string
+      - name: question
+        type: string
+      - name: answer
+        type: string
+    list: true
